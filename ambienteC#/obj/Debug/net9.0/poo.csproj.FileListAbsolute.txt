@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\bin\Debug\net9.0\poo.exe
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\bin\Debug\net9.0\poo.deps.json
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\bin\Debug\net9.0\poo.runtimeconfig.json
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\bin\Debug\net9.0\poo.dll
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\bin\Debug\net9.0\poo.pdb
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\obj\Debug\net9.0\poo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\obj\Debug\net9.0\poo.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\obj\Debug\net9.0\poo.AssemblyInfo.cs
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\obj\Debug\net9.0\poo.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\obj\Debug\net9.0\poo.dll
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\obj\Debug\net9.0\refint\poo.dll
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\obj\Debug\net9.0\poo.pdb
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\obj\Debug\net9.0\poo.genruntimeconfig.cache
+C:\Users\USUARIO\Documents\corredor\poo\ambienteC#\obj\Debug\net9.0\ref\poo.dll
